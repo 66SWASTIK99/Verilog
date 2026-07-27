@@ -1,0 +1,391 @@
+$date
+	Tue Jul 28 00:10:06 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1ps
+$end
+$scope module cpu_tb $end
+$scope module uut $end
+$var wire 8 ! alu_result [7:0] $end
+$var wire 1 " clk $end
+$var wire 8 # operand2 [7:0] $end
+$var wire 8 $ pc_out [7:0] $end
+$var wire 1 % rst $end
+$var wire 3 & write_reg [2:0] $end
+$var wire 1 ' write_enable $end
+$var wire 8 ( twos_comp_out [7:0] $end
+$var wire 1 ) sel_operand1 $end
+$var wire 1 * sel_2s_comp $end
+$var wire 8 + regout2 [7:0] $end
+$var wire 8 , regout1 [7:0] $end
+$var wire 3 - read_reg2 [2:0] $end
+$var wire 3 . read_reg1 [2:0] $end
+$var wire 8 / pc [7:0] $end
+$var wire 8 0 operand1 [7:0] $end
+$var wire 8 1 mux1_out [7:0] $end
+$var wire 16 2 inst [15:0] $end
+$var wire 8 3 immediate [7:0] $end
+$var wire 8 4 alu_out [7:0] $end
+$var wire 3 5 alu_op [2:0] $end
+$scope module alu_inst $end
+$var wire 8 6 operand1 [7:0] $end
+$var wire 8 7 operand2 [7:0] $end
+$var wire 3 8 alu_op [2:0] $end
+$var parameter 3 9 ADD $end
+$var parameter 3 : AND_OP $end
+$var parameter 3 ; CMP $end
+$var parameter 3 < DEC $end
+$var parameter 3 = INC $end
+$var parameter 3 > OR_OP $end
+$var parameter 3 ? SUB $end
+$var parameter 3 @ XOR_OP $end
+$var reg 8 A result [7:0] $end
+$upscope $end
+$scope module cu $end
+$var wire 1 " clk $end
+$var wire 1 % rst $end
+$var wire 1 ) sel_operand1 $end
+$var wire 3 B write_reg [2:0] $end
+$var wire 1 ' write_enable $end
+$var wire 1 C type_bit $end
+$var wire 1 * sel_2s_comp $end
+$var wire 3 D read_reg2 [2:0] $end
+$var wire 3 E read_reg1 [2:0] $end
+$var wire 16 F inst [15:0] $end
+$var wire 8 G immediate [7:0] $end
+$var wire 3 H alu_op [2:0] $end
+$var reg 8 I pc [7:0] $end
+$upscope $end
+$scope module imem $end
+$var wire 16 J inst [15:0] $end
+$var wire 8 K pc [7:0] $end
+$upscope $end
+$scope module rf $end
+$var wire 1 " clk $end
+$var wire 3 L read_reg1 [2:0] $end
+$var wire 3 M read_reg2 [2:0] $end
+$var wire 8 N regout1 [7:0] $end
+$var wire 8 O regout2 [7:0] $end
+$var wire 1 % rst $end
+$var wire 8 P write_data [7:0] $end
+$var wire 1 ' write_enable $end
+$var wire 3 Q write_reg [2:0] $end
+$var integer 32 R i [31:0] $end
+$upscope $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+b100 @
+b1 ?
+b11 >
+b101 =
+b110 <
+b111 ;
+b10 :
+b0 9
+$end
+#0
+$dumpvars
+b1000 R
+b0 Q
+b101 P
+b0 O
+b0 N
+b0 M
+b0 L
+b0 K
+b1000000000001010 J
+b0 I
+b0 H
+b101 G
+b1000000000001010 F
+b0 E
+b0 D
+1C
+b0 B
+b101 A
+b0 8
+b0 7
+b101 6
+b0 5
+b101 4
+b101 3
+b1000000000001010 2
+b0 1
+b101 0
+b0 /
+b0 .
+b0 -
+b0 ,
+b0 +
+0*
+1)
+b0 (
+1'
+b0 &
+1%
+b0 $
+b0 #
+0"
+b101 !
+$end
+#5
+b1000 R
+1"
+#10
+0"
+#12
+0%
+#15
+b1010 0
+b1010 6
+b1010 3
+b1010 G
+b1111 !
+b1111 4
+b1111 A
+b1111 P
+b101 1
+b11111011 (
+b1000000000010100 2
+b1000000000010100 F
+b1000000000010100 J
+b1 $
+b1 /
+b1 I
+b1 K
+b101 #
+b101 7
+b101 ,
+b101 N
+b101 +
+b101 O
+1"
+#20
+0"
+#25
+b11 0
+b11 6
+b11 !
+b11 4
+b11 A
+b11 P
+b1111 1
+b11110001 (
+b11 3
+b11 G
+b1 .
+b1 E
+b1 L
+b1 &
+b1 B
+b1 Q
+b0 #
+b0 7
+b0 ,
+b0 N
+b1111 +
+b1111 O
+b1000001000000110 2
+b1000001000000110 F
+b1000001000000110 J
+b10 $
+b10 /
+b10 I
+b10 K
+1"
+#30
+0"
+#35
+b11 1
+b11111101 (
+b11 0
+b11 6
+b100000 3
+b100000 G
+b11 +
+b11 O
+b1 -
+b1 D
+b1 M
+b0 .
+b0 E
+b0 L
+b0 &
+b0 B
+b0 Q
+b1 5
+b1 8
+b1 H
+0)
+0C
+b1100 !
+b1100 4
+b1100 A
+b1100 P
+b1000001000000 2
+b1000001000000 F
+b1000001000000 J
+b11 $
+b11 /
+b11 I
+b11 K
+b1111 #
+b1111 7
+b1111 ,
+b1111 N
+1"
+#40
+0"
+#45
+b1100 1
+b11110100 (
+b0 0
+b0 6
+b1101 !
+b1101 4
+b1101 A
+b1101 P
+b0 3
+b0 G
+b1100 +
+b1100 O
+b0 -
+b0 D
+b0 M
+b101 5
+b101 8
+b101 H
+1)
+1C
+b1100 #
+b1100 7
+b1100 ,
+b1100 N
+b1101000000000000 2
+b1101000000000000 F
+b1101000000000000 J
+b100 $
+b100 /
+b100 I
+b100 K
+1"
+#50
+0"
+#55
+b11 0
+b11 6
+b100000 3
+b100000 G
+b1 -
+b1 D
+b1 M
+0'
+b111 5
+b111 8
+b111 H
+0)
+0C
+b1010 !
+b1010 4
+b1010 A
+b1010 P
+b11 1
+b11111101 (
+b111000001000000 2
+b111000001000000 F
+b111000001000000 J
+b101 $
+b101 /
+b101 I
+b101 K
+b1101 #
+b1101 7
+b1101 ,
+b1101 N
+b11 +
+b11 O
+1"
+#60
+0"
+#65
+bx 1
+bx (
+b0 !
+b0 4
+b0 A
+b0 P
+bx 0
+bx 6
+x*
+bx 3
+bx G
+bx +
+bx O
+bx -
+bx D
+bx M
+bx #
+bx 7
+bx ,
+bx N
+bx .
+bx E
+bx L
+bx &
+bx B
+bx Q
+x'
+bx 5
+bx 8
+bx H
+x)
+xC
+bx 2
+bx F
+bx J
+b110 $
+b110 /
+b110 I
+b110 K
+1"
+#70
+0"
+#75
+b111 $
+b111 /
+b111 I
+b111 K
+1"
+#80
+0"
+#85
+b1000 $
+b1000 /
+b1000 I
+b1000 K
+1"
+#90
+0"
+#95
+b1001 $
+b1001 /
+b1001 I
+b1001 K
+1"
+#100
+0"
+#105
+b1010 $
+b1010 /
+b1010 I
+b1010 K
+1"
+#110
+0"
+#112
